@@ -1,0 +1,13 @@
+{
+  "name": "wastewise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A waste disposal guide with React frontend and lightweight Node API.",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

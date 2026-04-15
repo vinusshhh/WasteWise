@@ -1,0 +1,410 @@
+[
+  {
+    "id": "plastic-bottle",
+    "name": "Plastic bottle",
+    "aliases": ["water bottle", "soft drink bottle", "pet bottle", "plastic drink bottle"],
+    "category": "Recyclable",
+    "bin": "Dry recycling bin",
+    "condition": "Empty it, rinse lightly, and squash it if your local recycler allows crushing.",
+    "steps": [
+      "Pour out remaining liquid.",
+      "Quick-rinse to remove odor and residue.",
+      "Keep the cap on only if your local recycler accepts it; otherwise separate it.",
+      "Place it in the dry recycling stream."
+    ],
+    "rrr": {
+      "reduce": "Carry a reusable bottle to cut single-use plastic.",
+      "reuse": "Reuse sturdy bottles for short-term storage or plant watering.",
+      "recycle": "PET bottles are commonly recyclable when clean and dry."
+    },
+    "avoid": "Do not send bottles filled with liquid into recycling. Wet loads reduce recyclability.",
+    "impact": "Proper sorting keeps high-value plastic in circulation and prevents litter in drains and streets.",
+    "priority": "high"
+  },
+  {
+    "id": "pizza-box",
+    "name": "Pizza box",
+    "aliases": ["greasy cardboard", "food-stained cardboard"],
+    "category": "Mixed",
+    "bin": "Separate clean and dirty parts",
+    "condition": "Tear off the clean lid or side panels for recycling and compost or trash the greasy base.",
+    "steps": [
+      "Check for oil stains or stuck food.",
+      "Recycle only the clean cardboard sections.",
+      "Compost greasy pieces if local compost rules allow it.",
+      "Trash the dirty base if composting is not available."
+    ],
+    "rrr": {
+      "reduce": "Order mindfully to avoid excess packaging.",
+      "reuse": "Clean sections can be used for crafts or as drawer liners.",
+      "recycle": "Only clean fibers should go into paper recycling."
+    },
+    "avoid": "Do not place oily cardboard in paper recycling; it can contaminate the paper batch.",
+    "impact": "Separating clean fiber helps mills recover paper instead of rejecting whole loads.",
+    "priority": "medium"
+  },
+  {
+    "id": "banana-peel",
+    "name": "Banana peel",
+    "aliases": ["fruit peel", "food scrap", "organic waste"],
+    "category": "Organic",
+    "bin": "Compost or wet waste bin",
+    "condition": "Keep it with food scraps or compostables only.",
+    "steps": [
+      "Place it in a compost caddy or wet-waste bin.",
+      "Keep compostables free from plastic wrappers.",
+      "If home composting, chop into smaller pieces for faster breakdown."
+    ],
+    "rrr": {
+      "reduce": "Plan portions to cut food waste.",
+      "reuse": "Peels can support home compost for gardening.",
+      "recycle": "Organic waste is recycled into compost or biogas in many systems."
+    },
+    "avoid": "Do not mix food scraps with dry recyclables.",
+    "impact": "Organic diversion lowers landfill methane and returns nutrients to soil.",
+    "priority": "high"
+  },
+  {
+    "id": "battery",
+    "name": "Battery",
+    "aliases": ["aa battery", "aaa battery", "lithium battery", "alkaline battery", "used battery"],
+    "category": "Hazardous",
+    "bin": "E-waste or battery drop-off",
+    "condition": "Store used batteries in a dry container and tape battery terminals if required.",
+    "steps": [
+      "Do not throw batteries into regular trash or recycling.",
+      "Tape lithium or 9V terminals to prevent sparks.",
+      "Collect them in a non-metal container.",
+      "Take them to an authorized battery or e-waste collection point."
+    ],
+    "rrr": {
+      "reduce": "Choose rechargeable batteries where possible.",
+      "reuse": "Rechargeables extend product life across many cycles.",
+      "recycle": "Special recovery systems extract metals safely."
+    },
+    "avoid": "Never crush, burn, or puncture batteries.",
+    "impact": "Correct disposal prevents fires and keeps toxic metals out of soil and water.",
+    "priority": "critical"
+  },
+  {
+    "id": "glass-bottle",
+    "name": "Glass bottle",
+    "aliases": ["glass jar", "sauce bottle", "jam jar"],
+    "category": "Recyclable",
+    "bin": "Glass recycling or dry recycling bin",
+    "condition": "Empty and rinse before recycling; remove non-glass components if asked locally.",
+    "steps": [
+      "Empty the container fully.",
+      "Rinse out food or liquid residue.",
+      "Remove lids, corks, or pumps if your local rules require separation.",
+      "Place the glass in the correct recycling stream."
+    ],
+    "rrr": {
+      "reduce": "Buy refill packs or returnable glass when available.",
+      "reuse": "Jars work well for pantry storage.",
+      "recycle": "Glass can often be recycled repeatedly without major quality loss."
+    },
+    "avoid": "Do not mix ceramics, mirrors, or bulbs with bottle glass unless accepted.",
+    "impact": "Glass recycling reduces raw material extraction and cuts litter hazards.",
+    "priority": "medium"
+  },
+  {
+    "id": "styrofoam",
+    "name": "Styrofoam",
+    "aliases": ["thermocol", "foam packaging", "eps foam", "foam cup"],
+    "category": "Difficult",
+    "bin": "Special drop-off or trash",
+    "condition": "Most regular recycling programs do not accept it.",
+    "steps": [
+      "Check whether your city has a dedicated EPS or foam drop-off.",
+      "If there is no special program, place it in general trash.",
+      "Keep loose foam out of drains and open spaces because it breaks into litter easily."
+    ],
+    "rrr": {
+      "reduce": "Choose durable or fiber-based packaging instead.",
+      "reuse": "Clean blocks can be reused for cushioning during shipping.",
+      "recycle": "Recycle only through specialist foam collection programs."
+    },
+    "avoid": "Do not place foam in mixed recycling unless your local program clearly accepts it.",
+    "impact": "Foam is lightweight but persistent in the environment, so prevention matters most.",
+    "priority": "medium"
+  },
+  {
+    "id": "old-clothes",
+    "name": "Old clothes",
+    "aliases": ["torn clothes", "shirt", "jeans", "fabric", "textiles"],
+    "category": "Textile",
+    "bin": "Donation, reuse, or textile collection",
+    "condition": "Clean and dry clothes have the best chance of reuse or recycling.",
+    "steps": [
+      "Separate wearable clothes from damaged textiles.",
+      "Donate usable items to charities, shelters, or community swaps.",
+      "Send unwearable but clean fabrics to textile recycling if available.",
+      "Use badly damaged cloth as cleaning rags before final disposal."
+    ],
+    "rrr": {
+      "reduce": "Buy fewer, longer-lasting garments.",
+      "reuse": "Repair, swap, donate, or upcycle clothes.",
+      "recycle": "Textile recycling programs can recover fibers from clean fabric."
+    },
+    "avoid": "Do not donate wet, moldy, or heavily contaminated textiles.",
+    "impact": "Textile recovery reduces landfill volume and extends the life of useful materials.",
+    "priority": "medium"
+  },
+  {
+    "id": "tube-light",
+    "name": "Tube light",
+    "aliases": ["fluorescent tube", "cfl bulb", "light bulb"],
+    "category": "Hazardous",
+    "bin": "Hazardous waste or special lamp collection",
+    "condition": "Handle gently to avoid breakage because some lamps contain hazardous materials.",
+    "steps": [
+      "Keep the lamp intact if possible.",
+      "Do not place fluorescent tubes in regular trash or recycling.",
+      "Take them to a hazardous waste or approved lamp drop-off site."
+    ],
+    "rrr": {
+      "reduce": "Switch to long-life LEDs where possible.",
+      "reuse": "Working lamps should be used fully before replacement.",
+      "recycle": "Special recycling separates glass and captures hazardous components safely."
+    },
+    "avoid": "If broken, avoid sweeping dust into open areas; follow safe cleanup guidance.",
+    "impact": "Special handling prevents harmful substances from entering the environment.",
+    "priority": "critical"
+  },
+  {
+    "id": "medicine",
+    "name": "Expired medicine",
+    "aliases": ["tablet", "syrup", "pills", "medication"],
+    "category": "Hazardous",
+    "bin": "Pharmacy take-back or hazardous waste",
+    "condition": "Keep medicines in original packaging when possible and away from children.",
+    "steps": [
+      "Do not flush medicines unless official guidance tells you to do so.",
+      "Use a pharmacy or authorized medicine take-back program.",
+      "If no take-back exists, follow local solid waste authority guidance carefully."
+    ],
+    "rrr": {
+      "reduce": "Buy only the amount likely to be used.",
+      "reuse": "Unused medicines should not be informally shared.",
+      "recycle": "Medicines require controlled disposal rather than standard recycling."
+    },
+    "avoid": "Do not mix loose medicines into household recycling or dump them in drains.",
+    "impact": "Safe disposal prevents accidental poisoning and water contamination.",
+    "priority": "critical"
+  },
+  {
+    "id": "newspaper",
+    "name": "Newspaper",
+    "aliases": ["paper", "magazine", "office paper"],
+    "category": "Recyclable",
+    "bin": "Paper recycling bin",
+    "condition": "Keep paper dry and clean.",
+    "steps": [
+      "Stack or bundle dry paper separately from wet waste.",
+      "Remove food-soiled or laminated sections.",
+      "Place clean paper into the paper recycling stream."
+    ],
+    "rrr": {
+      "reduce": "Move to digital receipts and papers when practical.",
+      "reuse": "Use old paper for wrapping, crafts, or cleaning glass.",
+      "recycle": "Clean paper is widely recyclable."
+    },
+    "avoid": "Do not recycle soaked or heavily food-stained paper.",
+    "impact": "Dry paper recovery supports a high-volume recycling stream and reduces litter.",
+    "priority": "high"
+  },
+  {
+    "id": "diaper",
+    "name": "Diaper",
+    "aliases": ["nappy", "sanitary waste", "used diaper"],
+    "category": "Sanitary",
+    "bin": "Wrapped sanitary waste or general trash",
+    "condition": "Wrap securely before disposal to protect workers and public hygiene.",
+    "steps": [
+      "Drain or shake off loose contents into a toilet if appropriate.",
+      "Wrap the diaper securely in paper or a disposal bag.",
+      "Place it in the designated sanitary waste or general trash stream."
+    ],
+    "rrr": {
+      "reduce": "Consider reusable options where practical and hygienic.",
+      "reuse": "Single-use sanitary waste cannot be reused.",
+      "recycle": "Most municipal systems do not recycle standard disposable diapers."
+    },
+    "avoid": "Do not place diapers in recycling or compost.",
+    "impact": "Secure disposal improves street cleanliness and reduces exposure risks.",
+    "priority": "high"
+  },
+  {
+    "id": "electronics",
+    "name": "Broken electronics",
+    "aliases": ["phone", "charger", "earphones", "keyboard", "small appliance", "e-waste"],
+    "category": "Hazardous",
+    "bin": "E-waste collection point",
+    "condition": "Keep accessories together if possible and erase personal data from devices before drop-off.",
+    "steps": [
+      "Separate devices from regular household waste.",
+      "Remove personal data from phones or laptops if applicable.",
+      "Use an authorized e-waste recycler or municipal collection event."
+    ],
+    "rrr": {
+      "reduce": "Buy repairable devices and maintain them longer.",
+      "reuse": "Repair, donate, or resell working electronics.",
+      "recycle": "Formal e-waste systems recover metals and handle toxins safely."
+    },
+    "avoid": "Do not burn or dismantle electronics casually.",
+    "impact": "Responsible e-waste handling reduces toxic leakage and supports material recovery.",
+    "priority": "critical"
+  },
+  {
+    "id": "aluminum-can",
+    "name": "Aluminum can",
+    "aliases": ["soda can", "drink can", "tin can", "metal can"],
+    "category": "Recyclable",
+    "bin": "Dry recycling bin",
+    "condition": "Empty and rinse before placing it with metal recyclables.",
+    "steps": [
+      "Pour out remaining liquid.",
+      "Rinse briefly to remove sticky residue.",
+      "Crush only if your local recycling program allows it.",
+      "Place it in the dry recycling or metal stream."
+    ],
+    "rrr": {
+      "reduce": "Choose larger refill formats when practical.",
+      "reuse": "Clean cans can be repurposed for crafts or small storage.",
+      "recycle": "Aluminum is highly recyclable and valuable when kept clean."
+    },
+    "avoid": "Do not leave food or liquid inside the can before recycling.",
+    "impact": "Recovering aluminum saves significant energy compared with making new metal.",
+    "priority": "high"
+  },
+  {
+    "id": "plastic-wrapper",
+    "name": "Plastic wrapper",
+    "aliases": ["chips packet", "snack packet", "multi layer plastic", "food wrapper"],
+    "category": "Difficult",
+    "bin": "Special plastic collection or trash",
+    "condition": "Most mixed-plastic wrappers are not accepted in standard recycling.",
+    "steps": [
+      "Shake out crumbs or food residue.",
+      "Check for a special soft-plastic or flexible-packaging collection program.",
+      "If no dedicated collection exists, place it in general trash."
+    ],
+    "rrr": {
+      "reduce": "Choose bulk, refill, or low-packaging products.",
+      "reuse": "Single-use wrappers usually have limited reuse value.",
+      "recycle": "Recycle only through programs that explicitly accept flexible plastics."
+    },
+    "avoid": "Do not place mixed snack wrappers in normal paper or rigid-plastic recycling.",
+    "impact": "Correct handling reduces contamination in recycling loads and litter in public spaces.",
+    "priority": "medium"
+  },
+  {
+    "id": "milk-carton",
+    "name": "Milk carton",
+    "aliases": ["juice carton", "tetra pak", "beverage carton"],
+    "category": "Mixed",
+    "bin": "Carton recycling where available",
+    "condition": "Rinse and flatten the carton if the local recycling system accepts cartons.",
+    "steps": [
+      "Empty the carton fully.",
+      "Rinse quickly to remove leftover liquid.",
+      "Flatten it to save space if that is accepted locally.",
+      "Place it in carton recycling or dry recycling only if your city accepts cartons."
+    ],
+    "rrr": {
+      "reduce": "Use refillable beverage options when practical.",
+      "reuse": "Clean cartons can sometimes be reused for seed starters or crafts.",
+      "recycle": "Cartons need specialized recycling, so local acceptance matters."
+    },
+    "avoid": "Do not assume all paper-like cartons belong in paper-only recycling.",
+    "impact": "Sorting cartons correctly helps recover fiber while avoiding paper-stream contamination.",
+    "priority": "medium"
+  },
+  {
+    "id": "paint-can",
+    "name": "Paint can",
+    "aliases": ["paint bucket", "wall paint", "oil paint can"],
+    "category": "Hazardous",
+    "bin": "Household hazardous waste",
+    "condition": "Treat liquid or oil-based paint as hazardous unless local guidance says otherwise.",
+    "steps": [
+      "Keep paint in its original container with the label visible.",
+      "Do not pour leftover paint into drains or onto soil.",
+      "Take liquid paint to a household hazardous waste collection point.",
+      "If the container is completely dry and local rules allow it, dispose of the empty can as directed locally."
+    ],
+    "rrr": {
+      "reduce": "Buy only the amount of paint likely to be used.",
+      "reuse": "Donate usable leftover paint to community projects where allowed.",
+      "recycle": "Some hazardous-waste programs recover paint or containers through specialist systems."
+    },
+    "avoid": "Do not dump paint in open areas, storm drains, or regular recycling.",
+    "impact": "Proper paint disposal prevents chemical pollution and protects waterways.",
+    "priority": "critical"
+  },
+  {
+    "id": "cooking-oil",
+    "name": "Used cooking oil",
+    "aliases": ["frying oil", "waste oil", "kitchen oil"],
+    "category": "Special",
+    "bin": "Sealed container for drop-off or trash per local rules",
+    "condition": "Let the oil cool fully and store it in a sealed container.",
+    "steps": [
+      "Allow the oil to cool down completely.",
+      "Pour it into a sealed bottle or container.",
+      "Take it to a used-oil collection point if available.",
+      "If no collection exists, follow your local rule for sealed disposal in general waste."
+    ],
+    "rrr": {
+      "reduce": "Use only the oil quantity you need.",
+      "reuse": "Some cooking oils can be strained and reused safely for a limited time.",
+      "recycle": "Some communities collect used oil for biodiesel or industrial reuse."
+    },
+    "avoid": "Do not pour oil into sinks, drains, or onto the ground.",
+    "impact": "Keeping oil out of drains prevents blockages and protects wastewater systems.",
+    "priority": "high"
+  },
+  {
+    "id": "ceramic",
+    "name": "Broken ceramic",
+    "aliases": ["plate", "cup", "mug", "porcelain", "ceramic tile"],
+    "category": "Difficult",
+    "bin": "Wrapped trash or construction-waste stream",
+    "condition": "Most ceramic items are not accepted with bottle-glass recycling.",
+    "steps": [
+      "Wrap sharp fragments securely in paper or a sturdy bag.",
+      "Place small broken pieces in general trash unless local rules specify a masonry stream.",
+      "Use a construction or bulky-waste channel for heavy tile or sink pieces if needed."
+    ],
+    "rrr": {
+      "reduce": "Choose durable kitchenware and repair where possible.",
+      "reuse": "Unbroken pieces can be donated or reused; shards can sometimes be used in crafts with care.",
+      "recycle": "Ceramics usually need specialist construction-material recycling rather than glass recycling."
+    },
+    "avoid": "Do not mix ceramics with standard glass-bottle recycling.",
+    "impact": "Correct sorting protects glass recycling quality and reduces injury risk.",
+    "priority": "medium"
+  },
+  {
+    "id": "garden-waste",
+    "name": "Garden waste",
+    "aliases": ["leaves", "grass clippings", "twigs", "yard waste"],
+    "category": "Organic",
+    "bin": "Compost or green-waste collection",
+    "condition": "Keep garden waste separate from plastic, stones, and general trash.",
+    "steps": [
+      "Gather leaves, grass, and small trimmings separately.",
+      "Remove plastic ties, bags, or non-organic debris.",
+      "Place them in compost, a green-waste bin, or a municipal yard-waste collection."
+    ],
+    "rrr": {
+      "reduce": "Mulch clippings on-site when practical.",
+      "reuse": "Leaves and trimmings can be reused as mulch or compost feedstock.",
+      "recycle": "Green-waste systems turn plant matter into compost or soil conditioners."
+    },
+    "avoid": "Do not mix garden waste with dry recycling or sanitary waste.",
+    "impact": "Composting yard waste reduces landfill pressure and supports healthier soil.",
+    "priority": "high"
+  }
+]
